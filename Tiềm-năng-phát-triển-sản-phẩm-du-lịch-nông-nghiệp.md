@@ -1,0 +1,2 @@
+BHG – Tỉnh ta có nhiều tiềm năng phát triển du lịch nông nghiệp (DLNN). Tập trung khai thác và phát triển loại hình du lịch này là một trong những giải pháp được tỉnh quan tâm triển khai, thực hiện nhằm đa dạng hóa các sản phẩm du lịch, góp phần từng bước đưa du lịch trở thành ngành kinh tế mũi nhọn.
+[https://phuottuoitre.com/tiem-nang-phat-trien-san-pham-du-lich-nong-nghiep/](https://phuottuoitre.com/tiem-nang-phat-trien-san-pham-du-lich-nong-nghiep/)
