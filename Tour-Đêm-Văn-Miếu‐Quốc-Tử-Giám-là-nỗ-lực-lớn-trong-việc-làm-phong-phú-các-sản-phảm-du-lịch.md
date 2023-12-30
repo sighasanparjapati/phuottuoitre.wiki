@@ -1,0 +1,4 @@
+Tour đêm Văn Miếu-Quốc Tử Giám là tour đêm thứ 4 của Hà Nội được tổ chức, sau Tour Đêm Di tích Nhà tù Hỏa Lò, Hoàng thành Thăng Long và Bảo tàng Văn học Việt Nam.
+Tour đêm Văn Miếu-Quốc Tử Giám mang đến cho du khách những trải nghiệm mới, khác biệt so với việc tham quan di tích ban ngày.
+Cả không gian di tích được “biến hóa” bởi hệ thống ánh sáng và công nghệ 3D Mapping tạo nên một diện mạo mới, lung linh, huyền ảo và mang lại nhiều cảm xúc cho khách.
+[https://phuottuoitre.com/tour-dem-van-mieu-quoc-tu-giam-la-no-luc-lon-trong-viec-lam-phong-phu-cac-san-pham-du-lich/](https://phuottuoitre.com/tour-dem-van-mieu-quoc-tu-giam-la-no-luc-lon-trong-viec-lam-phong-phu-cac-san-pham-du-lich/)
