@@ -1,0 +1,3 @@
+Tấp nập đón du khách, NovaWorld Phan Thiet trở thành miền đất hứa
+Trong 9 tháng đầu năm 2023, tỉnh Bình Thuận đã đón hơn gần 7 triệu lượt khách, tăng 75% so cùng kỳ năm ngoái và đạt xấp xỉ 104% kế hoạch lượt khách của năm 2023. Doanh thu từ hoạt động du lịch ước đạt hơn 17.675 tỷ đồng, tăng gần gấp đôi so cùng kỳ năm trước và đạt 107% kế hoạch doanh thu của năm 2023. Với kết quả trên, ngành du lịch Bình Thuận đã cán đích kế hoạch cả năm sớm trước 3 tháng.
+[https://phuottuoitre.com/chay-dua-don-song-mua-cao-diem-du-lich-cuoi-nam-tai-novaworld-phan-thiet/](https://phuottuoitre.com/chay-dua-don-song-mua-cao-diem-du-lich-cuoi-nam-tai-novaworld-phan-thiet/)
