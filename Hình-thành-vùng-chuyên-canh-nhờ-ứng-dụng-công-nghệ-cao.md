@@ -1,0 +1,3 @@
+Bình Định đưa công nghệ cao vào sản xuất nông nghiệp, thay đổi thói quen sản xuất của hộ gia đình, giúp hình thành nhiều khu chuyên canh.
+Nhiều địa phương của Bình Định hiện trở thành mô hình chuyên canh sản xuất nông nghiệp. Theo đó, huyện Hoài Ân được mệnh danh là “thủ phủ” cây ăn quả của tỉnh; thị xã Hoài Nhơn tập trung cho phát triển kinh tế biển và sản phẩm đặc trưng địa phương; huyện Phù Cát là trung tâm của việc triển khai các mô hình chuyển đổi cây trồng cạn thích hợp; huyện Tây Sơn phát triển rừng cây gỗ lớn, quy hoạch các vùng trang trại cây ăn quả phục vụ du lịch…
+[https://phuottuoitre.com/hinh-thanh-vung-chuyen-canh-nho-ung-dung-cong-nghe-cao/](https://phuottuoitre.com/hinh-thanh-vung-chuyen-canh-nho-ung-dung-cong-nghe-cao/)
