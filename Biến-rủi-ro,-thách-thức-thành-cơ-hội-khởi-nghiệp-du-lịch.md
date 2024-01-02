@@ -1,0 +1,3 @@
+(KTSG Online) – Điểm nhấn của khởi nghiệp du lịch Quảng Nam trong thời gian gần đây là nhiều startup (nhà khởi nghiệp) đã vận dụng linh hoạt nhiều nguồn lực khác nhau, biến thách thức thành cơ hội chứ không chỉ biết dựa vào nguồn tài nguyên bản địa như trước đây.
+Cuối tháng 8 vừa qua, “Khu vườn Hội An” tại TP. Wernigerode (Đức) – thành phố kết nghĩa với TP. Hội An (Quảng Nam) – được khánh thành. Khu vườn trưng bày nhiều tác phẩm điêu khắc nghệ thuật từ gỗ. Và nguyên liệu của các tác phẩm nghệ thuật này được trục vớt từ củi lụt trôi từ thượng nguồn xuống hạ lưu theo dòng sông Thu Bồn.
+[https://phuottuoitre.com/bien-rui-ro-thach-thuc-thanh-co-hoi-khoi-nghiep-du-lich/](https://phuottuoitre.com/bien-rui-ro-thach-thuc-thanh-co-hoi-khoi-nghiep-du-lich/)
