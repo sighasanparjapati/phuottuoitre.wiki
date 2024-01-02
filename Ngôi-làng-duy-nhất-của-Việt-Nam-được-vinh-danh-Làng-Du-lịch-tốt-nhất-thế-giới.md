@@ -1,0 +1,4 @@
+Tân Hóa, Quảng Bình, là địa phương duy nhất của Việt Nam bầu chọn trong danh sách 260 làng du lịch đến từ 60 quốc gia tham dự giải, được UNWTO công nhận ngày 19/10.
+Sáng 14/11, tại xã Tân Hóa, huyện miền núi Minh Hóa, tỉnh Quảng Bình, chính quyền và người dân địa phương tổ chức Lễ đón nhận danh hiệu Làng Du lịch tốt nhất thế giới năm 2013 (Best Tourism Village) do Tổ chức Du lịch Thế giới (UNWTO) trao tặng.
+Tân Hóa là địa phương duy nhất của Việt Nam bầu chọn trong danh sách 260 làng du lịch đến từ 60 quốc gia tham dự giải, được UNWTO công nhận ngày 19/10.
+[https://phuottuoitre.com/ngoi-lang-duy-nhat-cua-viet-nam-duoc-vinh-danh-lang-du-lich-tot-nhat-the-gioi/](https://phuottuoitre.com/ngoi-lang-duy-nhat-cua-viet-nam-duoc-vinh-danh-lang-du-lich-tot-nhat-the-gioi/)
