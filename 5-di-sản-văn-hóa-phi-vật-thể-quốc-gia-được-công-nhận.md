@@ -1,0 +1,2 @@
+Theo các quyết định, tỉnh Quảng Ninh có 5 di sản văn hóa phi vật thể quốc gia được công nhận gồm: Nghệ thuật trình diễn dân gian hát Soóng Cọ của người Sán Chỉ tỉnh Quảng Ninh; Nghệ thuật trình diễn dân gian hát Soọng Cô của người Sán Dìu tỉnh Quảng Ninh; Lễ hội đình Đầm Hà (thị trấn Đầm Hà, huyện Đầm Hà); Lễ hội đình Vạn Ninh (xã Vạn Ninh, TP. Móng Cái) và Lễ hội Xuống đồng (phường Phong Cốc, TX. Quảng Yên).
+[https://phuottuoitre.com/5-di-san-van-hoa-phi-vat-the-quoc-gia-duoc-cong-nhan/](https://phuottuoitre.com/5-di-san-van-hoa-phi-vat-the-quoc-gia-duoc-cong-nhan/)
