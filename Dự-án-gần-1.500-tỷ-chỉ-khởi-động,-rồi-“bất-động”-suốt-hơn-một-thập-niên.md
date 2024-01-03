@@ -1,0 +1,2 @@
+Dự án Nhà máy xi măng Thanh Sơn tại xã Thúy Sơn, huyện Ngọc Lặc được UBND tỉnh Thanh Hóa cấp Giấy chứng nhận đầu tư từ tháng 3/2008. Dự án có quy mô công suất 2.500 tấn clinker/ngày (tương đương khoảng 0,91 triệu tấn xi măng/năm), diện tích sử dụng đất khoảng 36,14 ha, tổng vốn đăng ký đầu tư khoảng 1.474,8 tỷ đồng.
+[https://phuottuoitre.com/du-an-gan-1-500-ty-chi-khoi-dong-roi-bat-dong-suot-hon-mot-thap-nien/](https://phuottuoitre.com/du-an-gan-1-500-ty-chi-khoi-dong-roi-bat-dong-suot-hon-mot-thap-nien/)
